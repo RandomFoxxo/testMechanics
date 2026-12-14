@@ -54,7 +54,7 @@ export class Player {
             this.position.y = 0;
         }
 
-        if (this.keys[" "]) {
+        if (this.keys[" "] || this.isHeld) {
             this.position.y -= this.gravity * dt;
         } else {
             this.position.y += this.speed * dt;
